@@ -1,6 +1,6 @@
 
 <!-- Purple Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4C1D95,100:A855F7&text=Favour%20Lawrence&fontColor=FFFFFF&fontSize=54&fontAlignY=37&desc=DevOps%20%7C%20Backend%20%7C%20Cloud&descColor=E9D5FF&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4C1D95,100:A855F7&text=Favour%20Lawrence&fontColor=FFFFFF&fontSize=54&fontAlignY=37&desc=DevOps%20%7C%20Platform%20%7C%20Cloud&descColor=E9D5FF&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <div align="center">
   <br>
